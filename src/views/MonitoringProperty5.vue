@@ -4,6 +4,8 @@
     <div class="bg-primary text-white text-center m-2 p-3">
         <h3>Product: </h3>
         <h4>Price: {{ getTotalPrice(lowtaxrate) || currency  }} (High rate)</h4>
+        <h5>Price: {{ getTotalPrice(hightaxrate) || currency }} (low rate)</h5>
+        <span>{{  }}</span>
     </div>
  </template>
 

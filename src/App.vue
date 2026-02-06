@@ -9,7 +9,8 @@
   <!-- <MonitoringProperty2></MonitoringProperty2> -->
   <!-- <MonitoringProperty3></MonitoringProperty3> -->
   <!-- <MonitoringProperty4></MonitoringProperty4> -->
-  <MonitoringProperty5></MonitoringProperty5>
+  <!-- <MonitoringProperty5></MonitoringProperty5> -->
+  <MonitoringProperty6></MonitoringProperty6>
 </template>
 
 <script lang="ts" setup>
@@ -19,6 +20,7 @@ import MonitoringProperty from './views/MonitoringProperty.vue'
 import MonitoringProperty3 from './views/MonitoringProperty3.vue'
 import MonitoringProperty4 from './views/MonitoringProperty4.vue'
 import MonitoringProperty5 from './views/MonitoringProperty5.vue'
+import MonitoringProperty6 from './views/MonitoringProperty6.vue'
 
 
 // const name = ref('kayak')
